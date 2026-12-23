@@ -1,6 +1,6 @@
 ![Hi, I'm Arnav. CS, Data Science and Economics at UW–Madison. I build real-time apps and AI tools, and football stats got me into data. Graduating May 2027.](./assets/cover-v2.svg)
 
-I'm a senior at UW–Madison, graduating May 2027, and looking for full-time roles in software, data and AI engineering in India.
+I'm a senior at UW–Madison, graduating May 2027, and looking for full-time roles in software, data and AI engineering.
 
 **[Apps](#apps-people-actually-play-with) · [AI and data](#ai-and-data-that-do-real-work) · [Football](#football-got-me-into-data) · [Résumé ↗](https://arnavbatra.com/ArnavBatra_Resume.pdf) · [LinkedIn ↗](https://www.linkedin.com/in/batraarnav) · [Portfolio ↗](https://arnavbatra.com)**
 
