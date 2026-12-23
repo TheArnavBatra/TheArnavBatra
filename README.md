@@ -1,4 +1,4 @@
-![Hi, I'm Arnav. CS, Data Science and Economics at UW–Madison. I build real-time apps and AI tools, and football stats got me into data. Graduating May 2027.](./assets/cover-v2.svg)
+![Hi, I'm Arnav. CS, Data Science and Economics at UW–Madison. I build real-time apps and AI tools. Graduating May 2027.](./assets/cover-v2.svg)
 
 I'm a senior at UW–Madison, graduating May 2027, and looking for full-time roles in software, data and AI engineering.
 
