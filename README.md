@@ -2,7 +2,7 @@
 
 I'm a senior at UW–Madison, graduating May 2027, and looking for full-time roles in software, data and AI engineering.
 
-**[Apps](#apps-people-actually-play-with) · [AI and data](#ai-and-data-that-do-real-work) · [Football](#football-got-me-into-data) · [Résumé ↗](https://arnavbatra.com/ArnavBatra_Resume.pdf) · [LinkedIn ↗](https://www.linkedin.com/in/batraarnav) · [Portfolio ↗](https://arnavbatra.com)**
+**[Apps](#apps-people-actually-play-with) · [AI and data](#ai-and-data-that-do-real-work) · [Résumé ↗](https://arnavbatra.com/ArnavBatra_Resume.pdf) · [LinkedIn ↗](https://www.linkedin.com/in/batraarnav) · [Portfolio ↗](https://arnavbatra.com)**
 
 ## Apps people actually play with
 
@@ -53,14 +53,6 @@ A mentored research project with Prof. Kaiser Pister. I sampled and cleaned 1,12
 **Siemens Energy · Data Analyst and IT intern**
 
 Queried manufacturing data in Snowflake and built Tableau dashboards for equipment planning. Wrote the knowledge base for a transformer-winding AI agent and mapped 34 integration points across SAP, Teamcenter and MES. Earlier, built Power BI dashboards on 15,000+ IT tickets that cut manual reporting by over 60%.
-
-**Matchday content engine · Football community in Gurugram**
-
-I'm building an engine that turns player and leaderboard data into ready-to-post Instagram stories and player cards for each city, with AI finding the story in each week's numbers.
-
-## Football got me into data
-
-Analysing La Liga player stats in school is how I found data science, and I learned Python and SQL to do it. Sports tech is still where I want to build. **[archery-analytics ↗](https://github.com/TheArnavBatra/archery-analytics)** scrapes World Archery results into a Pandas pipeline and a Streamlit dashboard.
 
 ---
 
