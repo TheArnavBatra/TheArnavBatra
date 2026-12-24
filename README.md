@@ -30,11 +30,11 @@ Built with FLUX.1 schnell on Cloudflare Workers AI and OpenAI moderation.
 
 **[Play it live ↗](https://interlock-coral.vercel.app) · [Browse the source ↗](https://github.com/TheArnavBatra/interlock)**
 
-![A grid of 100 file icons with 74 in gold: 74% of instruction files tell AI agents "don't". The most common are don't add, don't use and don't commit.](./assets/study-files.svg)
+![Two grids of 100 file icons. 74% of files tell AI agents "never" or "don't"; 61% say "always" or "must". Based on 1,126 CLAUDE.md and AGENTS.md files.](./assets/study-compare.svg)
 
 **What do developers tell their AI coding agents?** · Python, pandas, Jupyter
 
-A research project mentored by Prof. Kaiser Pister. I sampled and cleaned 1,126 CLAUDE.md and AGENTS.md files from public GitHub repos and measured what's in them. The typical file is about 600 words. Across all of them, there are 2.3 "never" or "don't" lines for every "always" or "must".
+A research project mentored by Prof. Kaiser Pister. I sampled and cleaned 1,126 CLAUDE.md and AGENTS.md files from public GitHub repos and measured what's in them. The typical file is about 600 words. Across all of them, there are 2.3 "never" or "don't" lines for every "always" or "must". Common ones: don't add things nobody asked for, don't commit secrets, and don't edit generated files.
 
 **[Read the findings ↗](https://arnavbatra.com/research/claude-md-study) · [Browse the notebooks ↗](https://github.com/TheArnavBatra/claude-md-study)**
 
