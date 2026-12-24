@@ -30,7 +30,7 @@ Built with FLUX.1 schnell on Cloudflare Workers AI and OpenAI moderation.
 
 **[Play it live ↗](https://interlock-coral.vercel.app) · [Browse the source ↗](https://github.com/TheArnavBatra/interlock)**
 
-![Bar chart: 74% of files contain a "never" or "don't" instruction, and 61% contain an "always" or "must".](./assets/study-chart.svg)
+![A grid of 100 file icons with 74 in gold: 74% of instruction files tell AI agents "don't". The most common are don't add, don't use and don't commit.](./assets/study-files.svg)
 
 **What do developers tell their AI coding agents?** · Python, pandas, Jupyter
 
