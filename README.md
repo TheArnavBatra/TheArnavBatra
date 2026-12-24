@@ -2,9 +2,9 @@
 
 I'm a senior at UW–Madison, graduating May 2027, and looking for full-time roles in software, data and AI engineering.
 
-**[Apps](#apps-people-actually-play-with) · [AI and data](#ai-and-data-that-do-real-work) · [Résumé ↗](https://arnavbatra.com/ArnavBatra_Resume.pdf) · [LinkedIn ↗](https://www.linkedin.com/in/batraarnav) · [Portfolio ↗](https://arnavbatra.com)**
+**[Apps](#apps-ive-built) · [AI and data](#ai-and-data-that-do-real-work) · [Résumé ↗](https://arnavbatra.com/ArnavBatra_Resume.pdf) · [LinkedIn ↗](https://www.linkedin.com/in/batraarnav) · [Portfolio ↗](https://arnavbatra.com)**
 
-## Apps people actually play with
+## Apps I've built
 
 ![Two screens side by side: Tess and Sam move pieces on the same jigsaw, each seeing the other's cursor, until they finish it together.](./assets/interlock-live.gif)
 
