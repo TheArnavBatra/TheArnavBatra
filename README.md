@@ -2,7 +2,7 @@
 
 I'm a senior at UW–Madison, graduating May 2027, and looking for full-time roles in software, data and AI engineering.
 
-**[Projects](#projects) · [Experience](#experience) · [Résumé ↗](https://arnavbatra.com/ArnavBatra_Resume.pdf) · [LinkedIn ↗](https://www.linkedin.com/in/batraarnav) · [Portfolio ↗](https://arnavbatra.com)**
+**[Projects](#projects) · [Résumé ↗](https://arnavbatra.com/ArnavBatra_Resume.pdf) · [LinkedIn ↗](https://www.linkedin.com/in/batraarnav) · [Portfolio ↗](https://arnavbatra.com)**
 
 ## Projects
 
@@ -58,20 +58,6 @@ I wrote the offline queue and the Firestore security rules. A household can be f
 Pick your streaming services, swipe through films, and describe your mood to get AI picks from what's actually on your services.
 
 **[Try it ↗](https://swipewatch-six.vercel.app) · [Browse the source ↗](https://github.com/TheArnavBatra/swipewatch)**
-
-## Experience
-
-**Siemens Energy, Data Analyst and IT intern** (2025–2026)
-- Built Power BI dashboards on 15,000+ IT tickets, cutting manual reporting by over 60%.
-- Automated a device-recovery workflow tracking 2,000+ devices, saving an estimated $100K.
-- Wrote the knowledge base for a transformer-winding AI agent and mapped 34 integration points across SAP, Teamcenter and MES.
-- Queried manufacturing data in Snowflake and built Tableau dashboards for equipment planning.
-
-**SPAN Lab, UW–Madison, research assistant** (2026–present)
-- Building Tone Training, a React Native app that scores pronunciation with machine learning. Learners are testing it now.
-
-**AI Club at UW–Madison, Head of Industry and Campus Outreach** (2026–present)
-- Main contact for employers and campus groups.
 
 ---
 
